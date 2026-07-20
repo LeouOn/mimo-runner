@@ -1,0 +1,55 @@
+# Model files — never commit
+*.gguf
+*.safetensors
+*.bin
+*.cache/
+.cache/
+
+# Binaries — never commit
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.lib
+*.a
+
+# Build artifacts
+build/
+peng-mimo/
+mimo25_i4/
+mimo25_i4z/
+out/
+err/
+bin/
+
+# Logs
+*.log
+*.out
+*.err
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# WSL artifacts
+*.vhdx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local notes / scratch
+scratch/
+notes-local/
